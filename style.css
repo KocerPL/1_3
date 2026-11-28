@@ -25,7 +25,7 @@
     left: 0;
     transition: left 2s ease-in-out;
 }
-#ex6_content
+#ex6_content_animate
 {
     background-color: blue;
     height: 60px;
