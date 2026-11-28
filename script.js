@@ -9,7 +9,8 @@ let ex2_text = document.getElementById("ex2_text");
 let ex3_element = document.getElementById("ex3_element");
 let ex3_one = document.getElementById("ex3_one");
 let ex3_two = document.getElementById("ex3_two"); 
-let ex6_animate_button = document.getElementById("ex6_animate_button")
+let ex4_button = document.getElementById("ex4_button");
+let ex6_animate_button = document.getElementById("ex6_animate_button");
 ex1_button.addEventListener("click", () => {
   ex1_content.innerText = "";
   for (let i = 0; i < 9; i++) {
@@ -85,4 +86,9 @@ ex6_animate_button.addEventListener("click",()=>{
   setTimeout(()=>{
     element.style.left = "0px";
   },2000);
+});
+
+ex4_button.addEventListener("click",()=>{
+
+  document.body.style.backgroundColor = `rgb(${Math.random()*255},${Math.random()*255},${Math.random()*255})`;
 })

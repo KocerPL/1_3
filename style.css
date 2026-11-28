@@ -31,3 +31,7 @@
     height: 60px;
     padding: 4px;
 }
+body
+{
+    transition: background-color 1s linear;
+}
