@@ -5,7 +5,7 @@ let ex1_button = document.getElementById("ex1_button");
 let ex1_content = document.getElementById("ex1_content");
 
 let ex2_text = document.getElementById("ex2_text");
-
+let ex2_counter = document.getElementById("ex2_counter");
 let ex3_element = document.getElementById("ex3_element");
 let ex3_one = document.getElementById("ex3_one");
 let ex3_two = document.getElementById("ex3_two"); 
@@ -29,6 +29,7 @@ ex2_text.addEventListener("input",()=>{
    const numberRegex = /[0-9]/i;
    const letterRegex = /\p{L}/u;
    const specialCharRegex = /[^\p{L}\p{N}\s]/u;
+  ex2_counter.textContent = `Wpisano ${ex2_text.value.length} znaków`;
   if(ex2_text.value.length!=9)
   {
     console.log(ex2_text.value);
